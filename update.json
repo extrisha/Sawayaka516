@@ -1,6 +1,6 @@
 {
   "version": "0.9.0",
-  "versionCode": 103,
+  "versionCode": 102,
   "minVersionCode": 0,
   "notes": "① 统一全端应用图标与克制圆角矩形形状语言，主按钮、悬浮球与筛选下拉展开栏视觉全面对齐；② 升级外置扩展宿主至 Host API v3（原生声明式界面、卡片槽与标准化错误规范）；③ 修复课表卡片教师/教室贴底排版、切周渲染与先下拉再滑动卡顿问题，并对齐 Android/Windows 打包脚本。",
   "apk_github": "https://github.com/extrisha/Sawayaka516/releases/download/0.9.0/app-release.apk",
