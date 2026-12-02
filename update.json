@@ -1,21 +1,21 @@
 {
-  "version": "0.9.1",
-  "versionCode": 103,
+  "version": "0.9.3",
+  "versionCode": 105,
   "minVersionCode": 0,
-  "notes": "① 升级外置扩展宿主至 Host API v4（受控网络代理、SSO 票据交换、隔离网页授权、加密存储、图片积木与屏幕自动提亮），并加固重定向白名单与多视图亮度控制；② 修复教务评教拦截导致的登录与会话校验失败；③ 将校园卡与理评模块解耦为外置扩展，清理冗余依赖与硬编码。",
-  "apk_github": "https://github.com/extrisha/Sawayaka516/releases/download/0.9.1/app-release.apk",
-  "apk_gitee": "https://dl.sawayaka516.top/0.9.1/app-release.apk",
-  "sha256": "77b2573387d54ebf83ed3d65b25daecbf1cdd06830a80cdbfcc20ff00b9f7583",
+  "notes": "① 扩展宿主新增 life.middleCards 槽位、原生居中确认框（ui.confirm）与二维网格图（grid_map），优化筛选胶囊、浮层收起与边界拖拽稳定性；② 统一「今日」课表页底色与表头视觉，保持全应用风格一致；③ 清理扩展宿主冗余路径，提升整体渲染流畅度。",
+  "apk_github": "https://github.com/extrisha/Sawayaka516/releases/download/0.9.3/app-release.apk",
+  "apk_gitee": "https://dl.sawayaka516.top/0.9.3/app-release.apk",
+  "sha256": "c18e37a1f6090fc848a9fc6b8bbbfba85bef358df40ffbcd40db53e613864709",
   "windows": {
-    "version": "0.9.1",
-    "versionCode": 103,
+    "version": "0.9.3",
+    "versionCode": 105,
     "minVersionCode": 0,
-    "notes": "① 升级外置扩展宿主至 Host API v4（受控网络代理、SSO 票据交换、隔离网页授权、加密存储、图片积木与屏幕自动提亮），并加固重定向白名单与多视图亮度控制；② 修复教务评教拦截导致的登录与会话校验失败；③ 将校园卡与理评模块解耦为外置扩展，清理冗余依赖与硬编码。",
-    "setup_github": "https://github.com/extrisha/Sawayaka516/releases/download/0.9.1/litang-windows-x64-setup.exe",
-    "setup_cdn": "https://dl.sawayaka516.top/0.9.1/litang-windows-x64-setup.exe",
-    "setup_sha256": "ac8792aa97ee61799c25223d268e1e9176c63aa56c6ffc4ccd19173f55031071",
-    "portable_github": "https://github.com/extrisha/Sawayaka516/releases/download/0.9.1/litang-windows-x64-portable.zip",
-    "portable_cdn": "https://dl.sawayaka516.top/0.9.1/litang-windows-x64-portable.zip",
-    "portable_sha256": "48b4a086764ab5f94771c23266672ae9befd67d8e37b8e056a989f5d49df27dc"
+    "notes": "① 扩展宿主新增 life.middleCards 槽位、原生居中确认框（ui.confirm）与二维网格图（grid_map），优化筛选胶囊、浮层收起与边界拖拽稳定性；② 统一「今日」课表页底色与表头视觉，保持全应用风格一致；③ 清理扩展宿主冗余路径，提升整体渲染流畅度。",
+    "setup_github": "https://github.com/extrisha/Sawayaka516/releases/download/0.9.3/litang-windows-x64-setup.exe",
+    "setup_cdn": "https://dl.sawayaka516.top/0.9.3/litang-windows-x64-setup.exe",
+    "setup_sha256": "f72a1e0f0e377524238438a9d3468ac44886830cc94a732ea05b1830ce413771",
+    "portable_github": "https://github.com/extrisha/Sawayaka516/releases/download/0.9.3/litang-windows-x64-portable.zip",
+    "portable_cdn": "https://dl.sawayaka516.top/0.9.3/litang-windows-x64-portable.zip",
+    "portable_sha256": "da34dd6cb821b0a41217daab4d969f3f3ac2bd330387c72d1402540194e3c7c9"
   }
 }
