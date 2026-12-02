@@ -5,7 +5,7 @@
   "notes": "① 新增正式隐私声明与免责声明（使用须知），支持首次启动弹窗与登录页勾选双重确认；② 校园地图左下角新增上海理工大学官方资料来源与侵删标注及说明弹窗；③ 精简关于页，保留邮箱联系与完整声明弹层，并同步更新文档。",
   "apk_github": "https://github.com/extrisha/Sawayaka516/releases/download/0.9.5/app-release.apk",
   "apk_gitee": "https://dl.sawayaka516.top/0.9.5/app-release.apk",
-  "sha256": "b5c292529a5765cbfe1ed45c2f37113040e15740982da84be3489732e1bc7d28",
+  "sha256": "7c02ca980479ff8c9740f36a9e6c9fa1fec2630a5243917cdd22051788b52a80",
   "windows": {
     "version": "0.9.5",
     "versionCode": 107,
@@ -13,9 +13,9 @@
     "notes": "① 新增正式隐私声明与免责声明（使用须知），支持首次启动弹窗与登录页勾选双重确认；② 校园地图左下角新增上海理工大学官方资料来源与侵删标注及说明弹窗；③ 精简关于页，保留邮箱联系与完整声明弹层，并同步更新文档。",
     "setup_github": "https://github.com/extrisha/Sawayaka516/releases/download/0.9.5/litang-windows-x64-setup.exe",
     "setup_cdn": "https://dl.sawayaka516.top/0.9.5/litang-windows-x64-setup.exe",
-    "setup_sha256": "9da44974cbb9808640b38c459104cc85bb1536526b0f4f161ae3ad7d470b30d6",
+    "setup_sha256": "14880bc72a2b471312bec80b68c46e6b9cf62d76b9810d9c117b5bf850b06d8d",
     "portable_github": "https://github.com/extrisha/Sawayaka516/releases/download/0.9.5/litang-windows-x64-portable.zip",
     "portable_cdn": "https://dl.sawayaka516.top/0.9.5/litang-windows-x64-portable.zip",
-    "portable_sha256": "4f028945674b3c7ff629c8ae7601282590d5dc2a37e1621778819e0335b1693a"
+    "portable_sha256": "249d8c60205a1a68c467b715ebb67923b7e923b7f7caa62c7de06cdabf6057e4"
   }
 }
