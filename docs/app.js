@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s);
 const P=window.LitangPacker, docs=window.LitangDocs;
 const modes=['native','theme','webview'], names=['Native','Theme','WebView'];
-const packer={id:'packer',label:'在线校验与打包器',title:'在线校验与打包器',desc:'所有处理都在本地完成。文件不会上传，导入的脚本不会执行。',sections:['选择模板或导入','编辑源文件','校验与导出'].map(title=>({title,body:''}))};
+const packer={id:'packer',label:'在线校验与打包器',title:'在线校验与打包器',desc:'所有处理都在本地完成，支持 schemaVersion 2（Host API v8–v10）单文件 JSON 扩展包校验与打包。多文件 ZIP 扩展包（v9+）请使用仓库 tools/plugin/pack.mjs。',sections:['选择模板或导入','编辑源文件','校验与导出'].map(title=>({title,body:''}))};
 const pages=[...docs,packer];
 const paths={
  menu:'M3 6h18M3 12h18M3 18h18', search:'M17 17l5 5M19 10.5a8.5 8.5 0 1 1-17 0 8.5 8.5 0 1 1 17 0',
@@ -110,7 +110,7 @@ function render(){
       else a.removeAttribute('aria-current');
     });
     $('#toc').innerHTML='<h3>'+icon('toc')+'本页目录</h3>'+p.sections.map((s,j)=>`<a href="#${p.id}/${j}">${esc(clean(s.title))}</a>`).join('');
-    const hero=`<div class="intro"><span class="version">Host API v5</span><h1>${p.title}</h1><p>${p.desc}</p>`+(i===0?`<a class="btn primary" href="#quickstart">快速上手 ${icon('arrow')}</a>${$('#art').innerHTML}`:'')+'</div>';
+    const hero=`<div class="intro"><span class="version">Host API v10</span><h1>${p.title}</h1><p>${p.desc}</p>`+(i===0?`<a class="btn primary" href="#quickstart">快速上手 ${icon('arrow')}</a>${$('#art').innerHTML}`:'')+'</div>';
     main.className=p.id;
     main.innerHTML=hero+p.sections.map((s,j)=>`<section class="${s.action||''}"><h2>${s.action==='risk'||s.action==='danger'?icon('sandbox'):''}${esc(clean(s.title))}</h2>${p===packer?editor(j):markdown(s.body)+extra(s.action)}</section>`).join('')+
       '<footer>'+[pages[i-1],pages[i+1]].map((x,j)=>x?`<a href="#${x.id}">${j?'下一章 · '+x.label+' →':'← '+x.label}</a>`:'<span></span>').join('')+'</footer>';
